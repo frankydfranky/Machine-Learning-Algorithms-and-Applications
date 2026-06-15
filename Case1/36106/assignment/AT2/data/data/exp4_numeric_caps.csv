@@ -1,0 +1,12 @@
+,p01,p99
+cc_interest_rate,1.0,34.0
+outstanding_debt,29.177999999999997,4812.7237000000005
+avg_days_past_due,0.0,61.0
+count_credit_inquiries,0.0,15.0
+count_bank_accounts,0.0,10.0
+count_credit_history_years,16.989999999999995,397.0
+count_credit_cards,1.0,10.0
+count_delayed_payment,0.0,25.0
+loans_count,0.0,9.0
+feat_dti,0.00045952515703664797,0.44496294372524176
+feat_dpd_intensity,0.0,10.0

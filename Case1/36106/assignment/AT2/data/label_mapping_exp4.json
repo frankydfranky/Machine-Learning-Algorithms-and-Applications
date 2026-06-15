@@ -1,0 +1,12 @@
+{
+  "classes_": [
+    "Good",
+    "Poor",
+    "Standard"
+  ],
+  "mapping": {
+    "Good": 0,
+    "Poor": 1,
+    "Standard": 2
+  }
+}

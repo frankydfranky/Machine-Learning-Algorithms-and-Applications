@@ -1,0 +1,28 @@
+feature
+cc_interest_rate
+outstanding_debt
+avg_days_past_due
+count_credit_inquiries
+count_bank_accounts
+count_credit_history_years
+count_credit_cards
+count_delayed_payment
+loans_count
+feat_dti
+feat_dpd_intensity
+feat_emi_to_income
+credit_mix_Bad
+credit_mix_Good
+credit_mix_Standard
+min_amount_payment_No
+min_amount_payment_Yes
+last_5_loan_type_Auto Loan
+last_5_loan_type_Credit-Builder Loan
+last_5_loan_type_Debt Consolidation Loan
+last_5_loan_type_Home Equity Loan
+last_5_loan_type_Mortgage Loan
+last_5_loan_type_No Loan
+last_5_loan_type_Not Specified
+last_5_loan_type_Payday Loan
+last_5_loan_type_Personal Loan
+last_5_loan_type_Student Loan

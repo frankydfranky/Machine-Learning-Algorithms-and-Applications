@@ -1,0 +1,16 @@
+{
+  "features": [
+    "cc_interest_rate",
+    "outstanding_debt",
+    "avg_days_past_due",
+    "count_credit_inquiries",
+    "count_bank_accounts",
+    "count_credit_history_years",
+    "count_credit_cards",
+    "count_delayed_payment",
+    "loans_count",
+    "credit_mix",
+    "min_amount_payment",
+    "last_5_loan_type"
+  ]
+}

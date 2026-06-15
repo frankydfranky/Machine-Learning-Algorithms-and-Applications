@@ -1,0 +1,4 @@
+split,acc,bal_acc,f1_macro,f1_weighted,auc_macro_ovr,qwk,brier,preds_path,cm_path
+train,0.6633333333333333,0.7039622079463399,0.6563334944143665,0.6676486424874282,0.8035702426973076,0.4475650440189669,0.49401570521874066,c:\Users\user\OneDrive\桌面\36106\36106\assignment\AT2\data\preds_exp1_train.csv,c:\Users\user\OneDrive\桌面\36106\36106\assignment\AT2\data\confusion_matrix_exp1_train.csv
+valid,0.656,0.6955134626340526,0.6476181908811165,0.6615323605674568,0.7893095455262978,0.4478835556227275,0.5104307963258751,c:\Users\user\OneDrive\桌面\36106\36106\assignment\AT2\data\preds_exp1_valid.csv,c:\Users\user\OneDrive\桌面\36106\36106\assignment\AT2\data\confusion_matrix_exp1_valid.csv
+test,0.6668,0.7180471097451884,0.6622445226546173,0.6701786292656955,0.8106319281902031,0.4628115335377312,0.49227299497018157,c:\Users\user\OneDrive\桌面\36106\36106\assignment\AT2\data\preds_exp1_test.csv,c:\Users\user\OneDrive\桌面\36106\36106\assignment\AT2\data\confusion_matrix_exp1_test.csv

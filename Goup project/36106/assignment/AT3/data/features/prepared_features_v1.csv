@@ -1,0 +1,103 @@
+product_id,units_sold,orders,customers,territories,avg_order_qty,p90_order_qty,vmr,product_name,subcategory_name,CategoryName
+214,1218,1218,1195,8,1.0,1.0,0.0,"Sport-100 Helmet, Red",Helmets,Accessories
+215,1074,1074,1061,8,1.0,1.0,0.0,"Sport-100 Helmet, Black",Helmets,Accessories
+220,1152,1152,1135,9,1.0,1.0,0.0,"Sport-100 Helmet, Blue",Helmets,Accessories
+223,2394,1192,1171,9,2.0083892617449663,3.0,0.12778450600774863,AWC Logo Cap,Caps,Clothing
+226,249,249,248,8,1.0,1.0,0.0,"Long-Sleeve Logo Jersey, S",Jerseys,Clothing
+229,243,243,243,8,1.0,1.0,0.0,"Long-Sleeve Logo Jersey, M",Jerseys,Clothing
+232,238,238,238,7,1.0,1.0,0.0,"Long-Sleeve Logo Jersey, L",Jerseys,Clothing
+235,208,208,207,7,1.0,1.0,0.0,"Long-Sleeve Logo Jersey, XL",Jerseys,Clothing
+352,248,248,248,8,1.0,1.0,0.0,"Mountain-200 Silver, 38",Mountain Bikes,Bikes
+354,225,225,225,7,1.0,1.0,0.0,"Mountain-200 Silver, 42",Mountain Bikes,Bikes
+356,244,244,244,7,1.0,1.0,0.0,"Mountain-200 Silver, 46",Mountain Bikes,Bikes
+358,251,251,251,8,1.0,1.0,0.0,"Mountain-200 Black, 38",Mountain Bikes,Bikes
+360,246,246,246,8,1.0,1.0,0.0,"Mountain-200 Black, 42",Mountain Bikes,Bikes
+362,227,227,227,7,1.0,1.0,0.0,"Mountain-200 Black, 46",Mountain Bikes,Bikes
+371,63,63,63,6,1.0,1.0,0.0,"Road-250 Red, 58",Road Bikes,Bikes
+373,54,54,54,6,1.0,1.0,0.0,"Road-250 Black, 44",Road Bikes,Bikes
+375,64,64,64,6,1.0,1.0,0.0,"Road-250 Black, 48",Road Bikes,Bikes
+377,57,57,57,6,1.0,1.0,0.0,"Road-250 Black, 52",Road Bikes,Bikes
+379,59,59,59,7,1.0,1.0,0.0,"Road-250 Black, 58",Road Bikes,Bikes
+381,112,112,112,7,1.0,1.0,0.0,"Road-550-W Yellow, 38",Road Bikes,Bikes
+383,123,123,123,7,1.0,1.0,0.0,"Road-550-W Yellow, 40",Road Bikes,Bikes
+385,135,135,135,7,1.0,1.0,0.0,"Road-550-W Yellow, 42",Road Bikes,Bikes
+387,117,117,117,7,1.0,1.0,0.0,"Road-550-W Yellow, 44",Road Bikes,Bikes
+389,114,114,114,7,1.0,1.0,0.0,"Road-550-W Yellow, 48",Road Bikes,Bikes
+462,487,247,246,8,1.9716599190283401,2.0,0.11252899267597204,"Half-Finger Gloves, S",Gloves,Clothing
+464,537,273,268,7,1.967032967032967,3.0,0.13166349479198644,"Half-Finger Gloves, M",Gloves,Clothing
+466,515,250,247,7,2.06,3.0,0.14388349514563115,"Half-Finger Gloves, L",Gloves,Clothing
+471,91,91,91,7,1.0,1.0,0.0,"Classic Vest, S",Vests,Clothing
+472,111,111,111,7,1.0,1.0,0.0,"Classic Vest, M",Vests,Clothing
+473,115,115,115,9,1.0,1.0,0.0,"Classic Vest, L",Vests,Clothing
+474,165,165,165,7,1.0,1.0,0.0,"Women's Mountain Shorts, S",Shorts,Clothing
+475,169,169,169,6,1.0,1.0,0.0,"Women's Mountain Shorts, M",Shorts,Clothing
+476,182,182,182,7,1.0,1.0,0.0,"Women's Mountain Shorts, L",Shorts,Clothing
+477,4565,2287,2244,9,1.9960647135986007,3.0,0.12288380775955902,Water Bottle - 30 oz.,Bottles and Cages,Accessories
+478,2190,1091,1083,9,2.007332722273144,3.0,0.12965357909671926,Mountain Bottle Cage,Bottles and Cages,Accessories
+479,1943,979,975,7,1.9846782431052095,3.0,0.13318073785207307,Road Bottle Cage,Bottles and Cages,Accessories
+480,3255,1628,1552,9,1.9993857493857494,3.0,0.12442377442377434,Patch Kit/8 Patches,Tires and Tubes,Accessories
+481,286,144,143,7,1.9861111111111112,3.0,0.13277000777000778,"Racing Socks, M",Socks,Clothing
+482,294,147,147,7,2.0,3.0,0.1496598639455783,"Racing Socks, L",Socks,Clothing
+483,167,167,167,7,1.0,1.0,0.0,Hitch Rack - 4-Bike,Bike Racks,Accessories
+484,949,474,462,7,2.00210970464135,3.0,0.125392929710599,Bike Wash - Dissolver,Cleaners,Accessories
+485,2222,1110,1108,9,2.001801801801802,3.0,0.13141151953033123,Fender Set - Mountain,Fenders,Accessories
+486,116,116,116,7,1.0,1.0,0.0,All-Purpose Bike Stand,Bike Stands,Accessories
+487,394,394,392,8,1.0,1.0,0.0,Hydration Pack - 70 oz.,Hydration Packs,Accessories
+488,216,216,216,7,1.0,1.0,0.0,"Short-Sleeve Classic Jersey, S",Jerseys,Clothing
+489,203,203,202,8,1.0,1.0,0.0,"Short-Sleeve Classic Jersey, M",Jerseys,Clothing
+490,202,202,202,7,1.0,1.0,0.0,"Short-Sleeve Classic Jersey, L",Jerseys,Clothing
+491,227,227,227,8,1.0,1.0,0.0,"Short-Sleeve Classic Jersey, XL",Jerseys,Clothing
+528,3121,1560,1521,10,2.0006410256410256,3.0,0.11759031046919573,Mountain Tire Tube,Tires and Tubes,Accessories
+529,2379,1199,1143,8,1.9841534612176814,3.0,0.1289192584124149,Road Tire Tube,Tires and Tubes,Accessories
+530,1572,789,775,7,1.9923954372623573,3.0,0.13101423194883852,Touring Tire Tube,Tires and Tubes,Accessories
+535,856,429,415,7,1.9953379953379953,3.0,0.11447508877415427,LL Mountain Tire,Tires and Tubes,Accessories
+536,1132,571,571,8,1.9824868651488616,3.0,0.13765447760732205,ML Mountain Tire,Tires and Tubes,Accessories
+537,736,736,736,10,1.0,1.0,0.0,HL Mountain Tire,Tires and Tubes,Accessories
+538,1069,535,531,8,1.9981308411214953,3.0,0.11880087075876651,LL Road Tire,Tires and Tubes,Accessories
+539,956,487,479,7,1.9630390143737166,2.0,0.11855094378527918,ML Road Tire,Tires and Tubes,Accessories
+540,406,406,393,8,1.0,1.0,0.0,HL Road Tire,Tires and Tubes,Accessories
+541,1021,518,515,7,1.971042471042471,2.0,0.09262060437378752,Touring Tire,Tires and Tubes,Accessories
+560,45,45,45,7,1.0,1.0,0.0,"Touring-2000 Blue, 60",Touring Bikes,Bikes
+561,111,111,111,7,1.0,1.0,0.0,"Touring-1000 Yellow, 46",Touring Bikes,Bikes
+562,94,94,94,7,1.0,1.0,0.0,"Touring-1000 Yellow, 50",Touring Bikes,Bikes
+563,99,99,99,7,1.0,1.0,0.0,"Touring-1000 Yellow, 54",Touring Bikes,Bikes
+564,87,87,87,7,1.0,1.0,0.0,"Touring-1000 Yellow, 60",Touring Bikes,Bikes
+565,35,35,35,6,1.0,1.0,0.0,"Touring-3000 Blue, 54",Touring Bikes,Bikes
+566,32,32,32,7,1.0,1.0,0.0,"Touring-3000 Blue, 58",Touring Bikes,Bikes
+567,42,42,42,7,1.0,1.0,0.0,"Touring-3000 Blue, 62",Touring Bikes,Bikes
+568,37,37,37,7,1.0,1.0,0.0,"Touring-3000 Yellow, 44",Touring Bikes,Bikes
+569,33,33,33,6,1.0,1.0,0.0,"Touring-3000 Yellow, 50",Touring Bikes,Bikes
+570,25,25,25,6,1.0,1.0,0.0,"Touring-3000 Yellow, 54",Touring Bikes,Bikes
+571,30,30,30,7,1.0,1.0,0.0,"Touring-3000 Yellow, 58",Touring Bikes,Bikes
+572,30,30,30,7,1.0,1.0,0.0,"Touring-3000 Yellow, 62",Touring Bikes,Bikes
+573,118,118,118,7,1.0,1.0,0.0,"Touring-1000 Blue, 46",Touring Bikes,Bikes
+574,88,88,88,8,1.0,1.0,0.0,"Touring-1000 Blue, 50",Touring Bikes,Bikes
+575,104,104,104,7,1.0,1.0,0.0,"Touring-1000 Blue, 54",Touring Bikes,Bikes
+576,94,94,94,7,1.0,1.0,0.0,"Touring-1000 Blue, 60",Touring Bikes,Bikes
+577,49,49,49,7,1.0,1.0,0.0,"Touring-2000 Blue, 46",Touring Bikes,Bikes
+578,59,59,59,7,1.0,1.0,0.0,"Touring-2000 Blue, 50",Touring Bikes,Bikes
+579,49,49,49,7,1.0,1.0,0.0,"Touring-2000 Blue, 54",Touring Bikes,Bikes
+580,154,154,154,7,1.0,1.0,0.0,"Road-350-W Yellow, 40",Road Bikes,Bikes
+581,152,152,152,7,1.0,1.0,0.0,"Road-350-W Yellow, 42",Road Bikes,Bikes
+582,144,144,144,7,1.0,1.0,0.0,"Road-350-W Yellow, 44",Road Bikes,Bikes
+583,150,150,150,7,1.0,1.0,0.0,"Road-350-W Yellow, 48",Road Bikes,Bikes
+584,188,188,188,7,1.0,1.0,0.0,"Road-750 Black, 58",Road Bikes,Bikes
+585,30,30,30,7,1.0,1.0,0.0,"Touring-3000 Blue, 44",Touring Bikes,Bikes
+586,22,22,22,7,1.0,1.0,0.0,"Touring-3000 Blue, 50",Touring Bikes,Bikes
+587,89,89,89,7,1.0,1.0,0.0,"Mountain-400-W Silver, 38",Mountain Bikes,Bikes
+588,78,78,78,7,1.0,1.0,0.0,"Mountain-400-W Silver, 40",Mountain Bikes,Bikes
+589,79,79,79,8,1.0,1.0,0.0,"Mountain-400-W Silver, 42",Mountain Bikes,Bikes
+590,84,84,84,7,1.0,1.0,0.0,"Mountain-400-W Silver, 46",Mountain Bikes,Bikes
+591,30,30,30,7,1.0,1.0,0.0,"Mountain-500 Silver, 40",Mountain Bikes,Bikes
+592,27,27,27,7,1.0,1.0,0.0,"Mountain-500 Silver, 42",Mountain Bikes,Bikes
+593,21,21,21,7,1.0,1.0,0.0,"Mountain-500 Silver, 44",Mountain Bikes,Bikes
+594,28,28,28,6,1.0,1.0,0.0,"Mountain-500 Silver, 48",Mountain Bikes,Bikes
+595,26,26,26,7,1.0,1.0,0.0,"Mountain-500 Silver, 52",Mountain Bikes,Bikes
+596,25,25,25,7,1.0,1.0,0.0,"Mountain-500 Black, 40",Mountain Bikes,Bikes
+597,27,27,27,7,1.0,1.0,0.0,"Mountain-500 Black, 42",Mountain Bikes,Bikes
+598,32,32,32,7,1.0,1.0,0.0,"Mountain-500 Black, 44",Mountain Bikes,Bikes
+599,37,37,37,7,1.0,1.0,0.0,"Mountain-500 Black, 48",Mountain Bikes,Bikes
+600,28,28,28,7,1.0,1.0,0.0,"Mountain-500 Black, 52",Mountain Bikes,Bikes
+604,206,206,206,7,1.0,1.0,0.0,"Road-750 Black, 44",Road Bikes,Bikes
+605,199,199,199,7,1.0,1.0,0.0,"Road-750 Black, 48",Road Bikes,Bikes
+606,233,233,233,7,1.0,1.0,0.0,"Road-750 Black, 52",Road Bikes,Bikes
